@@ -11,6 +11,7 @@ import NotesContext from "./context/Context";
 const filterPosts = (notes, text) => {
   if (!text) {
     return notes;
+    console.log("changes");
   }
 
   return notes.filter((note) => {
